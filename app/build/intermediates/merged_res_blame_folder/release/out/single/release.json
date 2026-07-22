@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\layout_dialog_product.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\layout\\dialog_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.darfarm.prixhanout.app-merged_res-30:/layout_activity_main.xml.flat",
+        "source": "com.darfarm.prixhanout.app-main-31:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\drawable_ic_calculator.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\drawable\\ic_calculator.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\drawable_bg_selected.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\drawable\\bg_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\drawable_bg_normal.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\drawable\\bg_normal.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\drawable_bg_circle_white.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\drawable\\bg_circle_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\drawable_bg_badge.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\drawable\\bg_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\drawable_bg_dialog.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\drawable\\bg_dialog.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\layout_item_product.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\layout\\item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\drawable_ic_done.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\drawable\\ic_done.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-merged_res-30:\\drawable_ic_product_placeholder.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.darfarm.prixhanout.app-main-31:\\drawable\\ic_product_placeholder.xml"
+    }
+]

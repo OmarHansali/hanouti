@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <!-- Main Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:elevation="4dp">
+
+            <View
+                android:layout_width="48dp"
+                android:layout_height="48dp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="حانوتي"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#2E7D32"
+                android:gravity="center" />
+
+            <ImageButton
+                android:id="@+id/btnEditMode"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_settings"
+                android:scaleType="centerInside"
+                android:padding="8dp"
+                android:contentDescription="تعديل المنتجات" />
+        </LinearLayout>
+
+        <!-- Edit Mode Banner -->
+        <TextView
+            android:id="@+id/tvEditModeBanner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="وضع التعديل: انقر على 🗑️ لحذف المنتج"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:background="#D32F2F"
+            android:gravity="center"
+            android:padding="8dp"
+            android:visibility="gone"
+            android:elevation="6dp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Product List -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:padding="8dp"
+            android:clipToPadding="false" />
+    </LinearLayout>
+
+    <!-- Bottom Area: Panel + Buttons -->
+    <FrameLayout
+        android:id="@+id/bottomArea"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom">
+
+        <!-- Calculator Panel - slides above buttons -->
+        <LinearLayout
+            android:id="@+id/bottomPanel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:elevation="8dp"
+            android:visibility="invisible">
+
+            <!-- Total -->
+            <TextView
+                android:id="@+id/tvTotal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="المجموع: 0.00 درهم"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#1565C0"
+                android:gravity="center"
+                android:padding="6dp" />
+
+            <!-- Client Paid Input - RTL row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="6dp"
+                android:layoutDirection="rtl">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="الزبون:"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:layout_marginStart="8dp" />
+
+                <EditText
+                    android:id="@+id/etClientPaid"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="المبلغ"
+                    android:textSize="22sp"
+                    android:inputType="numberDecimal"
+                    android:gravity="center"
+                    android:background="@drawable/bg_input"
+                    android:padding="10dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="درهم"
+                    android:textSize="18sp"
+                    android:layout_marginEnd="8dp" />
+            </LinearLayout>
+
+            <!-- Change Display -->
+            <TextView
+                android:id="@+id/tvChangeDh"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="الباقي: 0.00 درهم"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#2E7D32"
+                android:gravity="center"
+                android:padding="4dp" />
+
+            <TextView
+                android:id="@+id/tvChangeRial"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 ريال"
+                android:textSize="16sp"
+                android:textColor="#666666"
+                android:gravity="center"
+                android:padding="4dp" />
+        </LinearLayout>
+
+        <!-- Buttons Bar - ALWAYS visible at bottom -->
+        <LinearLayout
+            android:id="@+id/buttonsBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:padding="8dp"
+            android:background="#FFFFFF"
+            android:elevation="10dp">
+
+            <Button
+                android:id="@+id/btnClearSelection"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="تراجع"
+                android:textSize="16sp"
+                android:backgroundTint="#FF6F00"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="4dp"
+                android:minHeight="48dp" />
+
+            <Button
+                android:id="@+id/btnNewSale"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="تجديد"
+                android:textSize="16sp"
+                android:backgroundTint="#1565C0"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="4dp"
+                android:minHeight="48dp" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- FAB - Add Product -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddProduct"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:src="@drawable/ic_add"
+        app:backgroundTint="#2E7D32"
+        app:tint="#FFFFFF"
+        app:fabSize="normal"
+        app:elevation="12dp" />
+
+    <!-- Calculator Toggle Button -->
+    <ImageButton
+        android:id="@+id/btnToggleCalculator"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="80dp"
+        android:background="@drawable/bg_circle_white"
+        android:src="@drawable/ic_calculator"
+        android:scaleType="centerInside"
+        android:padding="12dp"
+        android:elevation="12dp"
+        android:contentDescription="حاسبة" />
+
+</FrameLayout>
